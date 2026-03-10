@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+    <h1>Gabriel M. De Guzman</h1>
+    <p>Aspiring Web Developer | BSIT Student</p>
+    <button id="darkModeToggle">Toggle Dark Mode</button>
+    <button id="menuToggle">☰ Menu</button>
+</header>
+
+<nav id="navbar">
+    <ul>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<main>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        Hello! I am a passionate IT student who enjoys building websites and applications.
+    </p>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="projects-grid">
+
+        <article>
+            <h3>Project 1: Simple Blog System</h3>
+            <p>A CRUD blog application built using PHP and MySQL.</p>
+        </article>
+
+        <article>
+            <h3>Project 2: Recipe Finder App</h3>
+            <p>A Python application that searches recipes using an API.</p>
+        </article>
+
+        <article>
+            <h3>Project 3: Portfolio Website</h3>
+            <p>A personal portfolio website showcasing my skills and projects.</p>
+        </article>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+
+    <form id="contactForm">
+
+        <label>Name:</label>
+        <input type="text" id="name">
+
+        <label>Email:</label>
+        <input type="email" id="email">
+
+        <label>Message:</label>
+        <textarea></textarea>
+
+        <button type="submit">Send</button>
+
+    </form>
+
+</section>
+
+</main>
+
+<footer>
+    <p>© 2026 Gabriel M. De Guzman</p>
+    <p>Facebook | GitHub | LinkedIn</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
